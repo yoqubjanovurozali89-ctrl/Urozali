@@ -1,0 +1,2 @@
+# Urozali
+dasturchhi
